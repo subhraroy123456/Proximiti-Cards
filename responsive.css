@@ -1,0 +1,940 @@
+@media(min-width: 2500px) {
+    .testimonials .container {
+        max-width: 2550px !important;
+    }
+
+    .affiliate-total-earning {
+        position: absolute;
+        right: -10em;
+        top: 5.5em;
+    }
+}
+
+@media(min-width: 2000px) {
+    .hero-curve-img {
+        width: 3000px !important;
+    }
+
+    .hero-curve-img img {
+        width: 100%;
+        height: 100%;
+    }
+}
+
+@media(min-width: 1920px) and (max-width: 2400px) {
+    .testimonials .container {
+        max-width: 1920px !important;
+    }
+
+    .affiliet-right-img {
+        position: absolute;
+        right: 0;
+        top: 7em;
+        z-index: -1;
+    }
+
+    .affiliate-total-earning {
+        position: absolute;
+        right: 0;
+        top: -6em;
+    }
+}
+
+@media(min-width: 1601px) {
+    .container {
+        max-width: 1490px !important;
+    }
+}
+
+@media(max-width: 1919px) {
+    .hero-curve-img {
+        width: 2500px !important;
+    }
+
+    .hero-curve-img img {
+        width: 100%;
+        height: 100%;
+    }
+}
+
+@media(min-width: 1441px) and (max-width: 1700px) {
+    .container {
+        max-width: 1440px !important;
+    }
+}
+
+@media(max-width: 1600px) {
+    .affiliet-right-img {
+        position: absolute;
+        right: 0;
+        top: 11em;
+        z-index: -1;
+    }
+
+    .affiliate-total-earning {
+        position: absolute;
+        right: 0em;
+        top: -5.2em;
+    }
+}
+
+@media(max-width: 1440px) {
+    .affiliate-total-earning {
+        position: absolute;
+        right: 0em;
+        top: -4.8em;
+    }
+
+    .affiliet-right-img {
+        position: absolute;
+        right: 0;
+        top: 13em;
+        z-index: -1;
+    }
+
+    .hub-card-stack {
+        position: relative;
+        width: 466px;
+        height: 269px;
+        transform: rotate(30deg) skewX(-30deg);
+    }
+
+    .unmatchable-fees-box .hub-left-icon,
+    .unmatchable-fees-box .hub-right-icon {
+        z-index: 100;
+    }
+
+    .hub-fees-sec .unmatchable-fees-box {
+        padding: 135px 50px 135px 90px;
+    }
+
+    .container {
+        max-width: 1300px !important;
+    }
+
+    .unmatchable-fees-box .left {
+        min-width: 700px;
+    }
+
+    .unmatchable-fees-box .right-btm {
+        justify-content: flex-start;
+        margin-left: 150px;
+    }
+}
+
+@media(min-width: 1199px) and (max-width: 1366px) {
+    .hero-fb {
+        left: 0;
+    }
+}
+
+@media(min-width: 1024px) and (max-width: 1199px) {
+    .hero-fb {
+        left: -1em;
+    }
+
+    .transaction-img {
+        left: -3em;
+    }
+}
+
+@media(max-width: 1281px) {
+    .affiliate-total-earning {
+        position: absolute;
+        right: 0em;
+        top: -5.4em;
+    }
+}
+
+@media(max-width: 1199px) {
+    .affiliet-right-img {
+        position: absolute;
+        right: 0;
+        top: 22em;
+        z-index: -1;
+    }
+
+    .free-cards-content span {
+        font-size: 60px;
+    }
+}
+
+@media(max-width: 1024px) {
+    .unmatchable-fees-box .hub-right {
+        width: 700px
+    }
+
+    .unmatchable-fees-box .hub-left {
+        max-width: 100%;
+    }
+
+    .hub-fees-sec .unmatchable-fees-box {
+        padding: 70px 40px 250px;
+    }
+
+    .hub-fees-sec .unmatchable-fees-box .hub-left {
+        margin-bottom: 220px;
+    }
+
+    .policy-right,
+    .policy-left {
+        padding-left: 0;
+    }
+
+    .hero-left h1,
+    .inner-banner-content h1 {
+        font-size: 45px;
+    }
+
+    .pay-images {
+        width: 100%;
+    }
+
+    .pay-fb {
+        right: 0em;
+    }
+
+    .pay-google {
+        left: 0;
+    }
+
+    .unmatchable-fees-box {
+        flex-direction: column;
+    }
+
+    .unmatchable-fees-box .right-btm {
+        justify-content: center;
+        margin-left: 0;
+    }
+}
+
+@media(max-width: 991px) {
+    .affiliate-your-bin {
+        position: absolute;
+        left: 10em;
+        top: -0em;
+        z-index: 10;
+    }
+
+    .affiliate-total-earning {
+        position: absolute;
+        right: 10em;
+        top: -10em;
+    }
+
+    .hub-card-stack {
+        position: relative;
+        width: 378px;
+        height: 241px;
+        transform: rotate(30deg) skewX(-30deg);
+    }
+
+    .hub-hero .hero-left {
+        margin-bottom: 70px;
+    }
+
+    .hub-hero .hero-btm-row {
+        margin-top: 140px;
+    }
+
+    .affiliet-right-img {
+        position: absolute;
+        right: 0;
+        top: 15em;
+        z-index: -1;
+    }
+
+    .faq-pg-sec-right {
+        padding-left: 40px;
+    }
+
+    .faq-pg-sec-box {
+        padding: 40px 20px 0;
+    }
+
+    .inner-banner {
+        padding-bottom: 150px;
+    }
+
+    .hero-left {
+        margin-bottom: 400px;
+    }
+
+    .hero-btm-row {
+        margin-top: 370px;
+    }
+
+    .hero {
+        padding-top: 170px;
+    }
+
+    .pay-images-inner3 {
+        width: 100%;
+    }
+
+    .pay-youtube {
+        left: 12em;
+        bottom: 18em;
+    }
+
+    .testimonials .container {
+        padding-top: 70px;
+    }
+
+    .unmatchable-fees-box {
+        align-items: flex-start;
+    }
+
+    .unmatchable-fees-box .right {
+        margin-right: 0;
+        padding: 0 20px;
+    }
+
+
+
+    .unmatchable-fees-box .right .img {
+        width: auto;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .unmatchable-fees-box .right .img3 {
+        max-width: 350px;
+    }
+
+    .unmatchable-fees-box .left ul li span {
+        font-size: 22px;
+    }
+
+    .unmatchable-fees-box .left {
+        padding: 40px 20px;
+    }
+
+    .free-cards-content p {
+        margin-top: 20px;
+    }
+
+    .free-cards-content {
+        padding: 40px;
+    }
+
+    header .nav-right .menu {
+        gap: 0 20px;
+    }
+
+    .top-heading h2 {
+        font-size: 40px;
+    }
+
+    .hero-left h1,
+    .inner-banner-content h1 {
+        font-size: 42px;
+    }
+
+    .everything-you-need-sec {
+        padding: 70px 0;
+    }
+
+    .everything-you-need-content {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .everything-you-need-content .info {
+        padding: 30px 30px 0;
+        max-width: 100% !important;
+    }
+
+    .everything-you-need-row .col-12:nth-child(3) .everything-you-need-content {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .up-running-sec-inner {
+        padding: 70px 0;
+    }
+
+    .grdnt-left {
+        width: 170px;
+    }
+
+    .grdnt-right {
+        width: 170px;
+    }
+
+    .testimonials {
+        padding-bottom: 70px;
+    }
+}
+
+@media(max-width: 767px) {
+    .affiliate-your-bin {
+        position: absolute;
+        left: 0em;
+        top: -0em;
+        z-index: 10;
+    }
+
+    .affiliate-total-earning {
+        position: absolute;
+        right: 8em;
+        top: -8em;
+    }
+
+    .hub-hero {
+        padding-bottom: 40px;
+    }
+
+    .hub-hero-content-bx {
+        padding: 40px 20px 0;
+    }
+
+    .hero-left p {
+        font-size: 16px;
+    }
+
+    .hub-card-stack {
+        position: relative;
+        width: 342px;
+        height: 216px;
+        transform: rotate(30deg) skewX(-30deg);
+    }
+
+    .hub-fees-sec {
+        padding-top: 40px;
+    }
+
+    .faq-pg-sec-box {
+        padding-bottom: 30px;
+    }
+
+    .faq-pg-section {
+        padding-bottom: 40px;
+    }
+
+    .faq-pg-right-el {
+        margin-bottom: 25px;
+        width: 100%;
+    }
+
+    .faq-pg-right-el .faq-title {
+        align-items: flex-start;
+        gap: 0 12px;
+    }
+
+    .faq-pg-right-el .faq-title span {
+        font-size: 20px;
+    }
+
+    .faq-pg-right-el .faq-content p {
+        font-size: 16px;
+    }
+
+    .faq-pg-right-el .heading h4 {
+        font-size: 22px;
+    }
+
+    .faq-pg-sec-right {
+        padding-left: 0;
+        margin-top: 30px;
+    }
+
+    .faq-pg-sec-box .spy-nav {
+        height: initial;
+    }
+
+    .faq-pg-sec-box .scrollspy-wrapper {
+        flex-direction: column;
+    }
+
+    .inner-header nav ul li a.nav-btnn {
+        color: #fff !important;
+    }
+
+    .inner-header .bars svg path {
+        fill: #10192B !important;
+    }
+
+    .policy-sec {
+        padding: 160px 0 0px;
+    }
+
+    .policy-sec .top-heading h2 {
+        margin-bottom: 30px;
+    }
+
+    .policy-left {
+        padding-top: 25px;
+        border: none;
+    }
+
+    .policy-wrap h4 {
+        font-size: 20px;
+    }
+
+    .policy-wrap p {
+        font-size: 16px;
+    }
+
+    header nav li {
+        width: 100%;
+    }
+
+    header nav li.active .nav-btnn {
+        background: #4bad2a;
+    }
+
+    .hero-left a.btnn {
+        margin-top: 10px;
+    }
+
+    .hero-left {
+        margin-bottom: 300px;
+    }
+
+    .hero-google {
+        position: absolute;
+        right: 1em;
+        top: 2em;
+    }
+
+    .card-bal-img {
+        position: absolute;
+        right: -4em;
+        top: -9em;
+    }
+
+    .transaction-img {
+        left: -5em;
+    }
+
+    .hero-right {
+        max-width: 500px;
+        margin: auto;
+    }
+
+    .hero-fb img,
+    .hero-tiktok img,
+    .hero-google img {
+        width: 100px;
+    }
+
+    .hero-tiktok {
+        top: -15em;
+    }
+
+    .hero-fb {
+        left: 0em;
+    }
+
+    .hero-img {
+        width: 300px;
+        height: auto;
+    }
+
+    .hero-btm-row {
+        margin-top: 270px;
+    }
+
+    .pay-images-inner .pay-img {
+        width: 320px;
+        height: auto;
+    }
+
+    .pay-section-inner {
+        padding-top: 40px;
+    }
+
+    .testimonials {
+        padding-bottom: 40px;
+    }
+
+    .testimonials-content p {
+        font-size: 16px;
+    }
+
+    .testimonials .container {
+        padding-top: 40px;
+    }
+
+    .grdnt-left {
+        width: 100px;
+    }
+
+    .grdnt-right {
+        width: 100px;
+    }
+
+    .unmatchable-fees-box .right-btm {
+        margin-top: 20px;
+    }
+
+    .unmatchable-fees-box .right {
+        width: 100%;
+    }
+
+    .unmatchable-fees-box .right .right-top {
+        flex-direction: column;
+        gap: 20px 0;
+        align-items: center;
+    }
+
+    .unmatchable-fees-box .right .img {
+        width: 350px;
+        max-width: 350px !important;
+    }
+
+    .unmatchable-fees-box .left ul li span {
+        font-size: 18px;
+    }
+
+    .unmatchable-fees-box .left ul li svg {
+        width: 20px;
+    }
+
+    .unmatchable-fees-box .left ul {
+        margin-top: 20px;
+    }
+
+    .unmatchable-fees-box .left {
+        min-width: initial;
+    }
+
+    .cards-btn {
+        margin-top: 30px;
+    }
+
+    .free-cards-content {
+        padding: 30px 20px;
+    }
+
+    .free-cards-content h4 {
+        font-size: 22px;
+    }
+
+    .free-cards-content p {
+        font-size: 16px;
+    }
+
+    .free-cards {
+        padding: 40px 0;
+    }
+
+    .up-running-sec-inner {
+        padding: 40px 0;
+    }
+
+    .everything-you-need-content .info {
+        padding: 30px;
+    }
+
+    .everything-you-need-row .col-12:nth-child(3) .everything-you-need-content {
+        padding: 30px;
+    }
+
+    .everything-you-need-row .col-12:nth-child(3) .everything-you-need-content .info {
+        padding: 0 !important;
+    }
+
+    .everything-you-need-content .info h4 {
+        font-size: 22px;
+    }
+
+    .everything-you-need-content .info p {
+        font-size: 16px;
+    }
+
+    .hero-btm-box-row,
+    .everything-you-need-row,
+    .up-running-row {
+        margin-top: 10px;
+    }
+
+    .everything-you-need-sec {
+        padding: 40px 0;
+    }
+
+    header .bars {
+        display: flex;
+        min-width: 40px;
+        height: 40px;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    header .bars svg path {
+        fill: #fff !important;
+    }
+
+    header.show .menu {
+        right: 0;
+    }
+
+    header .menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        background: #10192B;
+        width: 300px;
+        height: 100vh;
+        overflow-y: auto;
+        flex-direction: column;
+        justify-content: flex-start !important;
+        padding: 0 10px;
+        padding-top: 80px;
+        transition: all .3s ease-in-out;
+    }
+
+    header .menu ul {
+        flex-direction: column;
+        justify-content: flex-start !important;
+        padding: 0;
+        margin: 0;
+    }
+
+    header .menu a {
+        width: 100%;
+        display: block;
+        border-bottom: 1px solid #ffffff11;
+        border-radius: 0;
+        padding: 10px;
+    }
+
+    header .menu a:last-of-type {
+        border-bottom: 0;
+    }
+
+    header .times {
+        position: absolute;
+        top: 1em;
+        left: .5em;
+        min-width: 40px;
+        height: 40px;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+    }
+
+    header .times svg path {
+        stroke: #fff;
+    }
+
+    header .btnn-grdnt {
+        display: initial;
+        align-items: initial;
+        justify-content: initial;
+        height: initial;
+        padding: initial;
+        border-radius: 16px;
+        box-shadow: initial;
+        background: initial;
+    }
+
+    header .btnn-grdnt span {
+        color: #fff;
+    }
+
+    header .nav-btnn {
+        height: initial;
+        padding: initial;
+        background: initial;
+    }
+
+    header .nav-btnn.active {
+        background: #4bad2a;
+    }
+
+    .top-heading h2 {
+        font-size: 26px;
+    }
+
+    .hero-left h1,
+    .inner-banner-content h1 {
+        font-size: 30px;
+    }
+
+    .pay-content .top-heading p {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .footer {
+        padding-bottom: 40px;
+        text-align: center;
+    }
+
+    .footer p {
+        text-align: center;
+    }
+
+    .footer ul {
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-content.policy ul {
+        display: flex;
+        flex-direction: column;
+        gap: 12px 0;
+    }
+
+    .unmatchable-fees-section {
+        padding-bottom: 50px;
+    }
+
+    .unmatchable-fees-box .hub-right {
+        width: 450px;
+    }
+
+    .unmatchable-fees-box .hub-left-icon {
+        left: -4em;
+    }
+
+    .hub-fees-sec-content .info h4 {
+        font-size: 22px;
+        line-height: 1.3;
+    }
+
+    .hub-fees-sec-content .info p {
+        font-size: 16px;
+    }
+
+    .hub-fees-sec-content {
+        padding: 40px 30px;
+    }
+
+    .hub-hero .hub-hero-content-bx {
+        padding: 40px 20px 0;
+    }
+
+    .hub-hero-content-bx h4 {
+        font-size: 22px;
+    }
+
+    .hub-hero-content-bx p {
+        font-size: 16px;
+    }
+}
+
+
+@media(max-width: 575px) {
+    .faq-pg-sec-box .spy-nav {
+        width: 100%;
+    }
+
+    .affiliate-total-earning,
+    .affiliate-your-bin {
+        display: none;
+    }
+
+    .hub-fees-sec .top-heading p {
+        margin-bottom: 10px;
+    }
+
+    .hub-fees-sec .unmatchable-fees-box {
+        padding: 30px 30px 170px;
+    }
+
+    .hub-fees-sec .unmatchable-fees-box .hub-left {
+        margin-bottom: 140px;
+    }
+
+    .unmatchable-fees-box .hub-right {
+        width: 100%;
+    }
+
+    .unmatchable-fees-box .hub-right-inner {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .unmatchable-fees-box .hub-right-inner .hub-right-img {
+        width: 250px;
+        height: auto;
+    }
+
+    .unmatchable-fees-box .hub-left-icon,
+    .unmatchable-fees-box .hub-right-icon,
+    .unmatchable-fees-box .hub-mid-icon,
+    .unmatchable-fees-box .hub-card-bal {
+        display: none;
+    }
+
+    .hero {
+        border-radius: 0 0 15px 15px;
+    }
+
+    .hero-left {
+        margin-bottom: 154px;
+    }
+
+    .hero-arrow {
+        margin: 0 auto 30px;
+    }
+
+    .hero-btm-row {
+        margin-top: 175px;
+    }
+
+    .hero-img {
+        width: 180px;
+        height: auto;
+    }
+
+    .hero-fb,
+    .transaction-img,
+    .hero-tiktok,
+    .hero-google,
+    .card-bal-img {
+        display: none;
+    }
+
+    .btnn {
+        height: 45px;
+        padding: 10px 30px;
+        font-size: 16px;
+    }
+
+    .pay-images-inner .pay-img:nth-child(1) {
+        transform: translate(-70%, 28%) rotate(410deg);
+    }
+
+    .pay-content {
+        padding-bottom: 200px;
+    }
+
+    .pay-images-inner2,
+    .pay-images-inner3 {
+        display: none;
+    }
+
+    .pay-images-inner .pay-img {
+        width: 200px;
+        height: auto;
+    }
+
+    .swiper-row {
+        margin-top: 20px;
+    }
+
+    .testimonials .swiper {
+        padding: 0 10px;
+    }
+
+    .unmatchable-fees-box .right .img {
+        width: 270px;
+        max-width: 270px !important;
+    }
+
+    .grdnt-left {
+        display: none;
+    }
+
+    .grdnt-right {
+        display: none;
+    }
+}
